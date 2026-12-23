@@ -19,3 +19,7 @@ currently:
 [Google](https://google.com)
 
 Welcome to my page! `print('Welcome!')`
+
+<p>
+  <a href="https://github.com/octocat"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=octocat&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=octocat&amp;skin=blueprint-cad&amp;mode=light" alt="octocat's contribution space shooter" width="100%"></picture></a>
+</p>
